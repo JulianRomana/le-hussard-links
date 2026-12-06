@@ -1,11 +1,71 @@
 {
-  "generatedAt": "2026-11-22T16:19:00.868Z",
+  "generatedAt": "2026-12-06T13:08:44.071Z",
   "channel": {
     "name": "Le Hussard",
     "handle": "@LeHussard",
     "url": "https://www.youtube.com/@LeHussard"
   },
   "videos": [
+    {
+      "id": "URGAny7cv4I",
+      "title": "LE PAPE A RÉAGI À L'AFFAIRE THÉLYSON ORÉLIEN !",
+      "thumbnail": "https://i.ytimg.com/vi/URGAny7cv4I/hqdefault.jpg",
+      "youtubeUrl": "https://www.youtube.com/watch?v=URGAny7cv4I",
+      "links": [
+        {
+          "label": "Le Grand Paris",
+          "author": "Aurélien Bellanger",
+          "keywords": [
+            "roman",
+            "politique",
+            "société",
+            "française",
+            "littérature"
+          ],
+          "url": "https://link.amazon/B00UxaFIw",
+          "type": "amazon"
+        },
+        {
+          "label": "Fictions",
+          "author": "Jorge Luis Borges",
+          "keywords": [
+            "fantastique",
+            "philosophie",
+            "argentine",
+            "littérature",
+            "xxe siècle"
+          ],
+          "url": "https://link.amazon/B076bRQD6",
+          "type": "amazon"
+        },
+        {
+          "label": "Du côté de chez Swann",
+          "author": "Marcel Proust",
+          "keywords": [
+            "roman",
+            "française",
+            "classique",
+            "mémoire",
+            "xxe siècle"
+          ],
+          "url": "https://link.amazon/B07BSrXbt",
+          "type": "amazon"
+        },
+        {
+          "label": "Les Enfants terribles",
+          "author": "Jean Cocteau",
+          "keywords": [
+            "roman",
+            "française",
+            "classique",
+            "psychologie",
+            "xxe siècle"
+          ],
+          "url": "https://link.amazon/B0382zczZ",
+          "type": "amazon"
+        }
+      ]
+    },
     {
       "id": "j-FtLtN4TJ8",
       "title": "CETTE 10/10 MACRONISTE T'EXPLIQUE COMMENT ELLE T'A MANIPULÉ ! (Tu es pitoyable.)",
